@@ -43,3 +43,7 @@ Pro 版通过激活码解锁，获取方式见仓库主页说明。
 ---
 
 *Miaoer is a desktop companion pet for macOS. Free version included; Pro version unlocks more scenes, outfits and actions.*
+
+## 支持妙儿
+
+- 爱发电：https://afdian.com/a/miaoerdesktop （5 元请妙儿喝奶茶，Pro 版激活码也在那里）
